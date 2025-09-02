@@ -1,0 +1,368 @@
+🧠 Basic-Level Questions
+
+1. what is Prompt?
+    Prompt is an instruction or input given to AI model to guide for good response.
+
+2. What is Prompt Engineering?
+    Prompt engineering is an art of crafting effective input to AI models to get accurate and relevant
+    response.
+
+3. Explain Prompt Engineering?
+    Prompt Engineering is a science and art of crafting clear, concise and strctured instructions
+    to AI models [such as ChatGpt(Open AI Model), Gemini(Google Model), Claude(Antropic),DeepSeek,
+    (Chaina), Copilot(Microsoft Model), Perflexity (America), Groq] to get the best results.
+
+4. Why is Prompt Engineering is necessary?
+    It ensures AI models produce meaningful, accurate and relevant responses.
+
+5. What inspired you become a Prompt Enginner?
+    Passion of AI & Language, and the opportunity to shape intelligence.
+
+6. What are the key skills needed to become Prompt Engineer?
+    Good communication skills, NLP Knowledge, Creativity skills, Reasoning skills, Analytical skills,
+    and Iterative Testing skills.
+
+7. How do you iterate on a prompt?
+    Review results/refine results/test again/repeat until requirement met.
+
+8. How do you choose the right prompt for an NLP task?
+    Define roles, goals, audience, and context; test variations and refine.
+
+9. What are the Ideal recommendation for writing clear prompts?
+    Be specific, concise and break complex tasks into steps.
+
+10. How do you deal with ambiguity in prompts?
+    Add contexts, clarify terms and provide examples.
+
+11. How does context affect a prompt?
+    Clear context improves AI Models output accuracy and relevance.
+
+12. What are the components of a prompt?
+    role, goal, context, examples, constraints, structure, tasks, & iterativ testing.
+
+13. What happens if a prompt is too broad?
+    Leads to vague, irrelevant, misleading, ambiguity responses.
+
+14. How do you refine a prompt?
+    Add clarity, context, constraints, examples and iterative testing and feedback.
+
+15. How does prompt engineering vary by model?
+    Model architexture and training.
+
+16. What is the role of feedback?
+    Guides prompt improvement.
+
+17. How do handle ambiguous prompts?
+    Rephrase or add context.
+
+
+📊 Intermediate-Level Questions
+
+1. What is a zero-shot prompt?
+    A Prompt without examples; the model infers the task from the instruction alone.
+
+2. What is one-shot Prompt?
+    A prompt with one example.
+
+3. What is a few-shot prompt?
+    A prompt with few examples to guide a model understanding.
+
+4. Why is specificity important in prompts?
+    Reduces ambiguity and improves response accuracy.
+
+5. How can you refine a prompt for better results?
+    Add context, clarify instructions, and test iteratively.
+
+6. What is prompt tuning?
+     Adjusting prompt phrasing and structure to improve model output.
+
+7. What is a misleading prompt? What is a leading prompt?
+    One that confuses the model, leading to incorrect responses.
+    One that guides AI towards specific answer.
+
+8. How does tone affect a prompt?
+    Influences the style and tone of AI's response.
+
+9. What is a data-driven prompt?
+    Uses specific data to guide the AI's response.
+
+10. What is an iterative prompt?
+    A prompt is refined through repeated testing and feedback.
+
+11. What is a multi-step prompt?
+    Break down complex task into small sequential steps.
+
+12. Can prompts train AI models?
+    Yes, in training datasets.
+
+13. What is few-shot learning?
+    Learning from a few examples in the prompt.
+
+14. What is adversarial prompts?
+    Designed to trick or confuse the model.
+
+15. What is tokenization?
+    Breaking text into units the model can process.
+
+16. How can metadata improve prompts?
+    Personalizes responses using user data.
+
+17. Example of a classification prompt?
+    Classify this text as positive or negative or neutral.
+
+18. How do you optimize prompts for chatbots?
+    Use clear, goal-oriented instructions.
+
+19. How do you design prompts for sentiment analysis?
+    Use examples and define sentiment categories.
+
+20. How do you optimize prompts for factual accuracy?
+    Add constraints and verify sources.
+
+21. How do you design prompts for ethical decision-making?
+    Include moral context and multiple perspectives.
+
+22. How do you create prompts for humor generation?
+    Use playful tone and cultural references.
+
+23. How do you design prompts for market analysis?
+    Include structured data and clear objectives.
+
+24. How do you create prompts for mental health support?
+    Use empathetic tone and safe language.
+
+25. How do you design prompts for conflict resolution?
+    Include context and balanced viewpoints.
+
+26. How do you optimize prompts for privacy protection?
+    Avoid sensitive data and anonymize inputs.
+
+27. How do you create multi-turn conversation prompts?
+    Maintain context across turns.
+
+28. How do you design prompts for education?
+    Use step-by-step guidance and examples.
+
+29. How do you create prompts for misinformation detection?
+    Include fact-checking and source validation.
+
+30. How do you design prompts for translation?
+    Specify source and target languages.
+
+31. How do you create prompts for emotional intelligence?
+    Include emotional cues and context.
+
+32. How do you design prompts for technical support?
+    Use structured problem descriptions.
+
+33. How do you create prompts for debugging code?
+    Include error messages and expected behavior.
+
+34. How do you design prompts for dynamic content adaptation?
+    Use variables and conditional logic.
+
+35. How do you maximize user engagement with prompts?
+    Use interactive and personalized language.
+
+36. How do you create domain-specific prompts?
+    Use industry terminology and context.
+
+37. How do you facilitate cross-cultural communication?
+    Use inclusive language and examples.
+
+38. How do you measure prompt reliability?
+    Test consistency across scenarios.
+
+39. How do you use prompts in reinforcement learning?
+    Guide agent behavior with structured inputs.
+
+🧪 Advanced-Level Questions
+
+1. What is prompt injection?
+    Embedding hidden instructions to manipulate AI behavior.
+
+2. What is prompt chaining?
+    Linking(connecting) multiple prompts where one output feeds into the next.
+
+3. How do you measure prompt effectiveness?
+    Based on accuracy, relevance, coherence and consistency.
+
+4. What is a compositional prompt?
+    Combining multiple prompts into one to do complex tasks.
+
+5. How do you avoid bias in prompts?
+    Use neutral language and diverse examples.
+
+6. What is a prompt template?
+    A reusable structure for consistent prompt creation.
+
+7. How do you handle failed prompts?
+    Analyze failure, adjust wording and retest.
+
+8. What is prompt-based adversarial attack?
+    Crafting prompts to intentionally confuse or mislead AI.
+
+9. What is a context window?
+    The amount of text the model can consider at a time.
+
+10. How does tokenization affect prompt engineering?
+    Influences how the model interpretes and processes input.
+
+11. What is prompt distillation?
+    Simplifying prompts while retaining effectiveness.
+
+12. How do you use prompts in retrieval-augmented generation?
+    Combine prompts with external data sources.
+
+13. What is prompt-based fine-tuning?
+    Training models using structured prompts.
+
+14. How do you design prompts for chain-of-thought reasoning?
+    Guide step-by-step logical reasoning.
+
+15. How do you use prompts for summarization?
+    Specify length, tone, and key points.
+
+16. How do you design prompts for code generation?
+    Include function names, inputs, and expected outputs.
+
+17. How do you use prompts for scientific writing?
+    Include structure, terminology, and citations.
+
+18. How do you design prompts for legal analysis?
+    Include case facts and legal principles.
+
+19. How do you use prompts for medical diagnosis?
+    Include symptoms, history, and constraints.
+
+20. How do you use prompts for financial forecasting?
+    Include historical data and prediction goals.
+
+21. How do you use prompts for simulation tasks?
+    Define parameters and expected outcomes.
+
+22. How do you use prompts for storytelling?
+    Include genre, characters, and plot structure.
+
+23. How do you use prompts for poetry generation?
+    Specify style, theme, and structure.
+
+24. How do you use prompts for image captioning?
+    Describe image content and tone.
+
+25. How do you use prompts for video summarization?
+    Include duration and key scenes.
+
+26. How do you use prompts for voice synthesis?
+    Specify tone, emotion, and pacing.
+
+27. How do you use prompts for game design?
+    Include mechanics, goals, and narrative.
+
+28. How do you use prompts for UX design?
+    Include user goals and interface elements.
+
+29. How do you use prompts for product descriptions?
+    Include features, benefits, and tone.
+
+30. How do you use prompts for resume writing?
+    Include job role, achievements, and format.
+
+31. How do you use prompts for interview preparation?
+    Include role, questions, and expected answers.
+
+32. How do you use prompts for social media content?
+    Include platform, tone, and hashtags.
+
+33. How do you use prompts for email drafting?
+    Include recipient, purpose, and tone.
+
+34. How do you use prompts for chatbot training?
+    Include intents, responses, and fallback logic.
+
+35. How do you use prompts for knowledge base creation?
+    Include structure, categories, and examples.
+
+36. How do you use prompts for API documentation?
+    Include endpoints, parameters, and examples.
+
+37. How do you use prompts for customer support?
+    Include issue types and resolution steps.
+
+38. How do you use prompts for onboarding flows?
+    Include user goals and step-by-step guidance.
+
+39. How do you use prompts for accessibility testing?
+    Include device types and user needs.
+
+40. How do you use prompts for ethical AI auditing?
+    Include fairness, transparency, and accountability checks.
+
+
+
+
+🌍 Specialized & Scenario-Based Questions
+
+1. How do cultural differences affect prompts?
+     Influences intepretation and responses.
+
+2. How do you create prompts for multilingual models?
+    Ensure clarity in target language and consider cultural nuances.
+
+3. What is a prompt-driven UI?
+    Interfaces where user interaction is guided by prompts.
+
+4. How do you balance creativity and accuracy?
+    Use constraints to guide output while allowing flexibility.
+
+5. How do you structure prompts for problem-solving?
+    Break down tasks into chunks and guide AI through steps.
+
+6. Can prompts evolve over time?
+    Yes, through feedback and iterative refinement.
+
+7. How do you use metadata in prompts?
+    Personalize responses using user data or context.
+
+8. What are the challenges in non-English prompt engineering?
+    Limited trained data, linguistic nuances, and cultural context.
+
+9. How do you ensure adaptability in prompts?
+    Use placeholders and modular design.
+
+10. How does prompt engineering apply to creative fields?
+    Guides AI in generating art, music, and story telling.
+
+🧩 Technical & Conceptual Questions
+
+1. What is a Generative AI Model?
+    Gen AI Model generates(creates) content such as text, images, audios, and videos.
+
+2. How does a Generative AI Model work?
+    Learns on trained data and generates content via unsupervised learning.
+
+3. What are Advantages of Generative AI Models?
+    Flexibility, realism, cost-effectiveness and data augmentation.
+
+4. What are Applications of Generative AI?
+    Text generation, Image generation, Audio generation, Video generation, Music composition,
+    and Simulation.
+
+5. What is machine learning? What is deep learning?
+    Machine learning is based on data training and is subset of AI. Deep learning is based on neural network
+    learning complex patterns and is subset of Machine learning.
+
+6. What is an instruction-based prompt?
+    Directs AI with explicit instructions (e.g. "Translate this...")
+
+7. What is a conversational prompt?
+    Designed for dialogue, often used in chatbots.
+
+8. How do you evaluate prompt output quality?
+    Based on accuracy, relevance, coherence, consistency, alignment and goals.
+
+9. What is prompt bias?
+    When prompt phrasing leads to skewed or unfair responses or misleading results.
+
+10. How do you mitigate prompt bias?
+    Use inclusive (standard english) languages, diverse examples and test across geographics and demographics.
